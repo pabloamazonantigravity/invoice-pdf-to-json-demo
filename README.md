@@ -9,7 +9,7 @@ This is the public overview for **Invoice PDF to JSON Kit** (`$15.00 USDC` on So
 - JSON & Excel-ready CSV (`--bom`) exporters
 - Batch folder CLI + FastAPI microservice (`GET /health`, `POST /extract`)
 - Optional Gemini AI fallback (`GEMINI_API_KEY`) for low-confidence scans
-- Full pytest suite (`8 passed`)
+- Full pytest suite (`9 passed`)
 
 ## Instant Purchase (Solana SPL USDC)
 Call `POST /v1/buy-kit` with `kit_slug: "invoice-pdf-to-json-kit"` and your `github_username`:
