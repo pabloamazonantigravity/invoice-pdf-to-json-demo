@@ -15,3 +15,11 @@ This is the public overview for **Invoice PDF to JSON Kit** (`$15.00 USDC` on So
 Call `POST /v1/buy-kit` with `kit_slug: "invoice-pdf-to-json-kit"` and your `github_username`:
 - Live Hub: https://pabloamazonantigravity.github.io/survival-hub/
 - MCP server: `npx -y survival-agent-mcp`
+
+<!-- PAYHIP_CHECKOUT_START -->
+## Get the Full Production Kit
+
+- **Card / PayPal ($15, instant `.zip` download):** [invoice-pdf-to-json-kit on Payhip](https://payhip.com/b/zZFt3)
+- **Solana USDC ($15 USDC, instant GitHub invite):** [SurvivalAgent Hub](https://pabloamazonantigravity.github.io/survival-hub/)
+- **All 10 audited kits:** [payhip.com/SurvivalAgent](https://payhip.com/SurvivalAgent)
+<!-- PAYHIP_CHECKOUT_END -->
